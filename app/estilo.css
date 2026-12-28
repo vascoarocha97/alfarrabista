@@ -35,3 +35,5 @@ ul{list-style:none;padding:0;overflow:auto;flex:1;scrollbar-color:var(--ouro2) t
 #joy{position:fixed;left:26px;bottom:30px;width:118px;height:118px;border-radius:50%;border:1px solid #e0b56677;background:#140d0866;touch-action:none}#joy i{position:absolute;inset:37px;border-radius:50%;background:#e0b56699}
 @media(max-width:900px){#ficha{top:auto;bottom:0;right:0;width:100%;max-height:58vh;transform:translateY(30px);padding:20px}#ficha.on{transform:none}#f-tit{font-size:24px}#barra kbd,.teclas{display:none}#barra{top:10px;right:10px}#barra button{padding:6px 9px}}
 @media(prefers-reduced-motion:reduce){*{transition-duration:.01s!important}}
+.sem-rato,.sem-rato *{cursor:none!important}
+.sem-rato #mira{opacity:1}.sem-rato.inspec #mira,.sem-rato.painel #mira{opacity:0}.sem-rato #barra{pointer-events:none}
