@@ -1,0 +1,14 @@
+# dados de cada pessoa: catálogo, capas, sinopses, listas e músicas
+/app/data/
+/app/covers/
+/build/
+/demo/
+/listas/
+/musica/*
+!/musica/LEIA-ME.txt
+/config.json
+/LEIA-ME.txt
+
+node_modules/
+__pycache__/
+*.log
