@@ -37,3 +37,4 @@ ul{list-style:none;padding:0;overflow:auto;flex:1;scrollbar-color:var(--ouro2) t
 @media(prefers-reduced-motion:reduce){*{transition-duration:.01s!important}}
 .sem-rato,.sem-rato *{cursor:none!important}
 .sem-rato #mira{opacity:1}.sem-rato.inspec #mira,.sem-rato.painel #mira{opacity:0}.sem-rato #barra{pointer-events:none}
+.rl{display:flex;align-items:stretch}.rl .rd{flex:1;min-width:0}.fav{display:flex;align-items:center;justify-content:center;gap:8px;min-width:46px;color:var(--ouro2)}.fav svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}.fav:hover,.fav.on{color:var(--ouro)}.fav.on svg{fill:currentColor}#v-fav{align-self:flex-start;margin:7px 0 4px;padding:5px 13px 5px 10px;border:1px solid #e0b56640;border-radius:4px}#v-fav span{color:var(--tinta)}#v-fav[hidden]{display:none}#r-fav{overflow:visible;list-style:none}

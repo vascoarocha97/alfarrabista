@@ -11,7 +11,7 @@ An *alfarrabista* is a Portuguese second-hand bookseller. This one takes the ebo
 - Signs over every aisle, plus a searchable catalogue that walks you to the shelf
 - A cart: collect books during a visit and export the list
 - Marks the books that are already on your Kobo
-- Portuguese classical radio (Antena 2) by default, other stations by genre, or your own music files
+- Portuguese classical radio (Antena 2) by default, other stations by genre with your favourites kept at hand, or your own music files
 
 ![An aisle with a window seat and rain outside](docs/corredor.jpg)
 

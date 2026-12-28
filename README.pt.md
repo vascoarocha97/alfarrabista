@@ -11,7 +11,7 @@ O Alfarrabista pega nos ebooks que tens no [Calibre](https://calibre-ebook.com) 
 - Letreiros em todos os corredores e um catálogo com pesquisa que te leva à estante
 - Carrinho: junta livros durante a visita e exporta a lista
 - Marca os livros que já tens no Kobo
-- Antena 2 por defeito, outras rádios por género, ou as tuas músicas
+- Antena 2 por defeito, outras rádios por género com as tuas favoritas à mão, ou as tuas músicas
 
 ![Um corredor com banco à janela e chuva lá fora](docs/corredor.jpg)
 
